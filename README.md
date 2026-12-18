@@ -58,4 +58,7 @@ python3 tools/archive_fts.py "關鍵字"          # archive.org 全文搜尋（�
 
 ## 授權
 
-**保留所有權利**（無 LICENSE 檔）。歡迎引用與查證，但請標明出處；不保證內容正確或完整，亦不構成任何法律意見。引用第三方文件（論文、判決、法規、新聞）時，權利屬各原權利人。
+- **研究文本**（本倉庫所有 `*.md`、`*.json`）：[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)——可自由引用、改作、散布，**須標明出處**（作者 frankshieh＋倉庫網址），並註明是否修訂；全文見 [`LICENSE`](LICENSE)。
+- **程式**（`folios.py`、`folio_ncl.py`、`ocr_safe.sh`、`tools/archive_fts.py`）：MIT License，見 [`LICENSE-CODE`](LICENSE-CODE)。
+- **不在授權範圍**：文中引用的第三方文件（法院判決、法規條文、學位論文、新聞、官方簡報等），權利屬各原權利人，本倉庫僅做書目著錄、連結與必要引用。
+- 本倉庫為研究中間稿，不附任何明示或默示擔保，且不構成法律或政治意見。
