@@ -3,6 +3,7 @@
 這是《蔡英文論文爭議》一份查證筆記的**附圖**：把 2019 年 LSE 公布本（`tsai.pdf`，417 頁）上被指為「20 餘處手寫塗改」的頁面，逐處裁切放大，讓讀者不用下載整本論文也能自行判斷這些記號是什麼樣子。
 
 - 製法：PDF 以 300 dpi 渲染 → 取**該行及其上下文**的區域裁切 → 轉灰階存 PNG。**未做任何修圖、未加強對比、未加標示**（避免被質疑加工）。
+- 手寫筆跡 OCR 讀不到，所以裁切框一律取到足以涵蓋手寫位置（上下各留超過一行）；**每張都以 OCR 回讀確認含該處印刷上下文**。若某張還是看不到手寫，回報即可再放寬。
 - 裁切一律是**單一連續區域**（同一頁、同一塊矩形）：**沒有跨頁拼接，也沒有中間留白或補白**。第 3 張（印刷頁 18）早期版本曾把上下兩段疊在一起、中間出現白隙，看起來像斷頁，已於 2026-12-18 改為單一連續裁切並重新產生 PDF。
 - 位置：以**頁首印出的頁碼**為準；PDF 頁序為 `tsai.pdf`（417 頁版）。
 - 每張都已用 OCR 回讀確認含目標字串。
@@ -24,7 +25,7 @@
 | [09_p172_pdf209_exporter_s.png](09_p172_pdf209_exporter_s.png) | 172 | `enables an exporter~~s~~ to practice…` | 手寫劃掉字尾 **s** | 刪字母 |
 | [10_p177_pdf214_practices.png](10_p177_pdf214_practices.png) | 177 | `previous practices` 之後 | 手寫插入一字（似 and），當場自行劃銷成一團墨 | 加字又刪（淨效果＝未改） |
 | [11_p187_pdf224_federal_trade.png](11_p187_pdf224_federal_trade.png) | 187 | `counterpart of the Federal Trade Commission`、`Tr^de` | Federal 橫劃；下方手寫 **Int'l** 亦被劃掉＋旁小三角（恢復記號）；caret＋手寫 a | 換字＋恢復記號＋補字 |
-| [12_p188_pdf225_160days.png](12_p188_pdf225_160days.png) | 188 | 流程圖頁左側箭線上方 | 手寫「**160 days**」 | 補漏（期間標註） |
+| [12_p188_pdf225_160days.png](12_p188_pdf225_160days.png) | 188 | 流程圖：`Sufficiency of evidence` 與 `Preliminary Determination (s.733 b2)` 兩條箭線之間 | 手寫「**160 days**」（位於兩箭線中間的空隙，約頁高 39–41%） | 補漏（期間標註） |
 | [13_p216_pdf254_producers.png](13_p216_pdf254_producers.png) | 216 | `the ~~producers~~ in the antidumping administration` | producers 劃掉＋下方小三角 | 刪除又恢復記號 |
 | [14_p230_pdf268_bumping_injury.png](14_p230_pdf268_bumping_injury.png) | 230 | `(E) Determination of ~~Bumping~~` | 上方手寫 **Injury** | **換字（法律術語）** |
 | [15_p237_pdf275_certain.png](15_p237_pdf275_certain.png) | 237 | `there was a certa^in danger of discrimination` | 原打字 certin，caret＋手寫 a | 補漏字 |
