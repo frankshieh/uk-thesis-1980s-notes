@@ -26,7 +26,7 @@
 | [09_p172_pdf209_exporter_s.png](09_p172_pdf209_exporter_s.png) | 172 | `enables an exporter~~s~~ to practice…` | 手寫劃掉字尾 **s** | 刪字母 |
 | [10_p177_pdf214_practices.png](10_p177_pdf214_practices.png) | 177 | `previous practices` 之後 | 手寫插入一字（似 and），當場自行劃銷成一團墨 | 加字又刪（淨效果＝未改） |
 | [11_p187_pdf224_federal_trade.png](11_p187_pdf224_federal_trade.png) | 187 | `counterpart of the Federal Trade Commission`、`Tr^de` | Federal 橫劃；下方手寫 **Int'l** 亦被劃掉＋旁小三角（恢復記號）；caret＋手寫 a | 換字＋恢復記號＋補字 |
-| [12_p188_pdf225_160days.png](12_p188_pdf225_160days.png)　→ [**細節圖**](12b_p188_pdf225_160days_detail.png)／[標註版](12_p188_pdf225_160days_marked.png) | 188 | 流程圖：`Sufficiency of evidence` 與 `Preliminary Determination (s.733 b2)` 兩箭線之間的**空白帶** | 手寫標註（筆記判讀為「**160 days**」；OCR 讀不到，請自行看細節圖判讀）。**位置在整張圖的 76–82% 高度、靠左 21–31% 寬度**，字很小，縮圖容易漏看 | 補漏（期間標註） |
+| [12_p188_pdf225_160days.png](12_p188_pdf225_160days.png)　→ [**細節圖**](12b_p188_pdf225_160days_detail.png)／[標註版](12_p188_pdf225_160days_marked.png) | 188 | 流程圖：`Sufficiency of evidence` 與 `Preliminary Determination (s.733 b2)` 兩箭線之間的**空白帶** | 手寫「**160 days**」（2026-12-18 作者目視細節圖確認；OCR 讀不到，數字判讀靠肉眼）。**位置在整張圖的 76–82% 高度、靠左 21–31% 寬度**，字很小，縮圖容易漏看 | 補漏（期間標註） |
 | [13_p216_pdf254_producers.png](13_p216_pdf254_producers.png) | 216 | `the ~~producers~~ in the antidumping administration` | producers 劃掉＋下方小三角 | 刪除又恢復記號 |
 | [14_p230_pdf268_bumping_injury.png](14_p230_pdf268_bumping_injury.png) | 230 | `(E) Determination of ~~Bumping~~` | 上方手寫 **Injury** | **換字（法律術語）** |
 | [15_p237_pdf275_certain.png](15_p237_pdf275_certain.png) | 237 | `there was a certa^in danger of discrimination` | 原打字 certin，caret＋手寫 a | 補漏字 |
