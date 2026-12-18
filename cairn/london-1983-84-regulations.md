@@ -5,7 +5,7 @@ summary: "倫敦大學《Regulations for Internal Students 1983–84》M.Phil./P
 tags: [london-university, 1983-84, regulations, thesis-deposit, microform, aslib, ommitted-pages]
 contains: [當前結論, 論據, 教訓, 開放問題]
 created: "2026-12-16"
-updated: "2026-12-16"
+updated: "2026-12-18"
 related: [tsai-thesis-records.md, thesis-controversy-digest.md, uk-thesis-format-rules.md]
 authoring_mode: ai_generated
 ---
@@ -21,7 +21,7 @@ authoring_mode: ai_generated
 2. **口試前要交三份**（§11.7）；其中兩份須依 Academic Registrar 的指示裝訂；口試另帶一本（§11.8、§22.3）。
 3. **寄存（deposit）靠報考時簽的授權書，不是靠口試後補交**：§12.1(a) 考生授權「若授學位，論文存入 University of London Library 及 appropriate School or Institute 的圖書館並供公開查閱、館際互借、複製」。→ 1983–84 制**沒有**「口試後考生另交兩本定稿」的條文，也**沒有**「口委須把論文寄回教務處」的條文（那是 2006 指引 §32／2007 指示／2014 §4.3.10 的東西）。
 4. **典藏本可以是微縮替代**：§12.1(e)「I authorise the University of London to make a **microform copy** of my thesis in due course as **the archival copy for permanent retention in substitution for the original copy**」；§12.1(c) 另授權大學把論文借給 **British Library**，由 BL 製作 microform 供館際互借與供應複本。
-5. **摘要義務在 1984 年已明定**：§9.14 每本論文須附不超過 **300 字**摘要，並另交一份 **loose copy**；§12.1(b) 授權大學把摘要供 **Aslib index of theses** 刊登。→ 直接解釋 ASLIB／BRITS 紀錄的來源。
+5. **摘要義務在 1984 年已明定**：§9.14 每本論文須附不超過 **300 字**摘要，並另交一份 **loose copy**；§12.1(b) 授權大學把摘要「for inclusion in any published list of theses… or for consultation in any central file of abstracts」（**原文未點名 Aslib**，見下方更正註記）。→ 直接解釋 ASLIB／BRITS 紀錄的來源。
 6. **小修改期限是一個月**：§22.7 口委得要求 minor amendments，「must be made **within a period of one month**」，修改後的論文交回口委（或指定的一位）確認。**不是三個月**（2006 指引才是三個月）。
 7. **頒授條件**：§13.1「After the examiners have reached a decision, every candidate will be notified by the **Academic Registrar** of the result」；§13.2 文憑於授學位後送達。**未見「須先收到最終本才發結果」之類條件。**
 8. **缺頁**：印刷頁 **1514–1524（11 頁）不在檔案中**（PDF p14 為 1513，下一頁 PDF p15 直接跳 1525）。缺的是 **M.Phil.** 部分（§14 入學資格後段、§15–§18 M.Phil. 考試程序、§19 前段）；**Ph.D. 全部關鍵條文（§9–§13、§20–§22）都在**。
@@ -46,12 +46,134 @@ authoring_mode: ai_generated
 
 **§12.1 全文（p.1512）**：「Candidates … will at the time of entry to the examination be required to sign a declaration in the following terms:」
 - (a) 「I authorise that the thesis presented by me in [year] for examination for the M.Phil./Ph.D. degree of the University of London, shall, **if a degree is awarded, be deposited in the University of London Library and in the library of the appropriate School or Institute** and that, subject to the conditions set out in paragraph 12.1(d) below, my thesis be made available for public reference, inter-library loan and copying.」
-- (b) 「I authorise the University of London to supply a copy of the abstract of my thesis for publication in the **Aslib index of theses** offered for higher degrees in British universities or in any supplement thereto, or for consultation in any central file of abstracts of such theses.」
+- (b) 「I authorise the University of London to supply a copy of the abstract of my thesis **for inclusion in any published list of theses** offered for higher degrees in British universities or in any supplement thereto, or for consultation in any central file of abstracts of such theses.」
+  - **更正註記（2026-12-18）**：本檔先前把 (b) 記成「for publication in the **Aslib index of theses** offered for higher degrees…」，**該語非 1983–84 原文**。以 300 dpi 重新 OCR p.1512 兩次核對，原文是「for **inclusion in any published list of theses** offered for higher degrees…」，**未點名 Aslib**。帶「ASLIB Index of Theses」字樣的是 **UoL 2006／2007 指示 §7**（「An extra copy of the abstract typed on the special form provided with the entry form, is required for publication in the ASLIB Index of Theses」）。→ ASLIB／BRITS 紀錄的**條文依據**在 1983–84 是 §12.1(b)＋§9.14（授權大學提供摘要、供任何出版清單或中央摘要檔），不是條文點名 Aslib；此點不影響「ASLIB／BRITS 收錄以已授學位為前提」的推論。
 - (c) 「I authorise the University of London to **lend a copy of my thesis to the British Library** and authorise that Library … **to make a microform copy** for the purposes of inter-library loan and the supply of copies.」
 - (d) 讀者須先簽聲明：「I recognise that the copyright of the above-mentioned thesis rests with the author and that no quotation from it or information derived from it may be published without the prior written consent of the author.」← 與大英圖書館現行 **TDF（DSC-40）** 用語相同（TDF 由查閱者簽）。
 - (e) 「I authorise the University of London to **make a microform copy of my thesis in due course as the archival copy for permanent retention in substitution for the original copy**.」
 - (f) 不侵害第三人權利之保證；(g) 「in the event of my thesis being not approved by the examiners, this declaration would become void.」
 - §12.2：考生得於註冊時向 Academic Council 申請 (a) 五年內保留同意權、(b) 五年內不公開摘要。
+
+### 若「國圖版＝定稿版」為真：手寫的時間只能落在哪一格（2026-12-18）
+
+> 前提（用戶設定）：**國圖版（2019 公布本）＝1984 定稿版**，按本檔第六十輪定義＝「內容（版面、字句、頁序）與 1984 年最後交校收藏、經口試審定之版本相同；不要求實體同一」。
+
+| 時點 | 內容 | 與「國圖版＝定稿版」相容？ |
+|---|---|---|
+| **t1** 1983-06 提交前（打字後作者自校） | 手寫在**繳交前**已存在 → **A 三本與 B 一本全部都有這 17 處**；§9.12「presented in **typescript or print**」於繳交時部分內容即非打字（形式爭議）；打字者 Tina Sung 與指導教授都可能見過 | **相容**（且必然：定稿＝當時狀態） |
+| **t2** 1983-06 提交 → 1983-10 中口試之間 | 考試進行中考生自行改動。1983–84 規章**沒有**這條通道（唯一事後改動通道是 §22.7，且須**口委指定**） | **相容但無條文依據**；且須解釋口委實際讀的是改前還是改後 |
+| **t3** 口試後 §22.7（1983-10 中～11 月中，一個月內） | 唯一合法路徑；但須 (i) 口委**要求** specified minor amendments、(ii) 一個月內完成、(iii) 交口委（或指定之一位）**確認** | **與府方說法矛盾**：總統府 2019-09-23「口委當場通過論文，並沒有要求修改內容」。若走 t3，即承認口委曾要求修改，且至今**未見任何確認紀錄** |
+| **t4** 1984 年後（她留在手上的本子上補劃） | 若如此，國圖版的內容就不等於 1984 經審定之版本 | **不相容**（除非承認「定稿版」主張失敗） |
+
+**結論**：在「國圖版＝定稿版」的前提下，手寫**只能落在 t1 或 t2**（即繳交時就已存在）；**t3 與府方「未要求修改」的說法互斥**，t4 則直接推翻定稿版主張。而 t1／t2 一旦成立，就落回**可否證預測**（本檔第六十輪）：1984 年送審那三本（與口試自帶本）**也都必須帶同樣的 17 處原子筆刪改、左靠齊頁、頁碼 295 重複**；且繳交文本上有「**未寫字的 caret（p299）**」「**自加自刪（p177）**」這種**編輯未完成狀態**，在 1983 年打字正式繳交本上極不尋常。
+
+**補一層（2026-12-18，回應「她怎麼會在口試通過後改出這種本子」）**：
+1. **1983–84 制在她手上根本沒有「口試後做定稿本」這個動作**——§11.7 的三本是**口試前**交的，「口試後另交兩本定稿本」是 2006／2007 才有的規定（IOE 2008 亦同）。故她不可能靠「口試後修改」產出一份制度意義上的定稿。
+2. 口試後唯一被承認的修改是 **§22.7**（口委要求、一個月、交口委確認）。府方既稱「沒有要求修改」，則口試後即無任何**制度上**的修改可言。
+3. 因此若那 17 處在口試後才出現，它們只能是**她私人在自己留存本上的校閱**——不具制度效力、也不改變經審定之文本；那麼這一本就不能稱為「定稿版」（只能是作者留存的工作本）。
+4. 而若在口試前（t1／t2）就存在，則依「指導教授／口委不會讓這種本子過關」的常識（本檔已收 Moses 1984、Nightingale 1984 等實務證據），該本也不可能是 1984 年交出去的那一本。→ **兩條路都不通向「國圖版＝定稿版」。**
+5. 技術限制：2019 公布本係「影本再次影印」（府方自述），**筆跡年代無法鑑定**；要主張定稿版，須有 1984 年實物或檔案（送審本、口委報告、§22.7 確認紀錄），至今全無。
+6. 同本上的其他痕跡支持「拼裝工作本」：**左靠齊段（印刷頁 93–97、172、299–300，疑重打換頁）**與**頁碼 295 重複**（本檔 §1.3 表）。
+
+### 1980 年代英國實務：指導教授看稿、格式責任、口試結果、時距（外部證據，2026-12-18 查得）
+
+> 用戶質疑「1980 年代英國指導教授會連整潔都不在乎嗎」。→ 本輪查證（兩個子代理＋archive.org 全文檢索）。**框線：條文 vs 實務要分開**——條文層（§10.1／§9.8）沒有給指導教授格式或校對義務；實務層他確實讀稿。以下皆附出處。
+
+**A. 指導教授讀不讀稿（實務期待，非條文）**
+- Moses (1984) *Higher Education Research and Development* 3(2) p.164：「Whereas the supervisor **should read all drafts and the completed draft before submission** and criticise constructively, too much actual rewriting might impinge on the student's claim to originality…」；同文亦稱 supervisor「often are required and widely expected to read drafts critically」。出處 <https://files.eric.ed.gov/fulltext/ED250977.pdf>（澳洲 Queensland 的 supervisor workshop 調查，**非英國**）。
+- Phillips & Pugh, *How to Get a PhD*（1987 初版，ERIC 摘要 ED333809；五版全文另見網上）：涵蓋「the form of a Ph.D. thesis」；五版文字把格式說成考生自己要查的規章（「it is important for you to check those that apply to you」）。
+- 本輪 archive.org 全文檢索（我方自查）**Graves & Varma eds., *Working for a Doctorate*（Routledge 1997）**：「this necessarily means having something **neatly typed, not handwritten** — **you must make the supervisor's task as easy as possible**. A supervisor today has a right to expect that all research students should…」（archive.org `workingfordoctor0000unse`，全文檢索片段）→ **「整潔、打字、不要手寫」是考生對指導教授的義務**。
+
+**B. 指導教授「背書格式」的機制存在嗎？——有，但不在 UoL 1983–84**
+- Nightingale (1984)〈Examination of Research Theses〉（同 1984 期刊，p.141）：「many revisions seemed fairly trivial matters related to the format of the thesis or referencing or even proofreading; the Committee sought to reduce these by having **supervisors sign a form at submission which states that they have seen the completed work and it is in the required form**」；口委報告表亦有「(b) the literary presentation of the thesis is satisfactory」。→ 制度化「指導教授簽名背書格式」的實例（澳洲 Macquarie），**UoL 1983–84 條文無此表單**（已逐字讀 §9–§13、§20–§22，僅 §10.1、§9.8 兩處指導教授動作）。
+- 格式標準另走技術軌：**BS 4821:1990**〈Recommendations for the presentation of theses and dissertations〉（<https://knowledge.bsigroup.com/products/recommendations-for-the-presentation-of-theses-and-dissertations>），1972 年已有前版。
+
+**C. 1980 年代的政策壓力在「完成率／監督品質」，不在格式查核**
+- **Swinnerton-Dyer 報告**（ABRC postgraduate education working party）：HC Deb 24 Feb 1982 cc405–6W，逐字 <https://api.parliament.uk/historic-hansard/written-answers/1982/feb/24/swinnerton-dyer-report>。
+- **Winfield (1987)**, *The Social Science PhD. The ESRC Inquiry on Submission Rates*；Green & Powell (2005) 述其為「early evidence of the low submission rates… led to a major policy change involving **sanctions to departments** that did not achieve target rates」。
+- **Rudd (1985)**, *A New Look at Postgraduate Failure*（SRHE）；ERIC EJ361257 摘要：退學原因含「**poor supervision**」。
+
+**D. 口試結果的分布（近代資料；1980 年代無可比統計）**
+- **沒有全國統計**：Morley, Leonard & David (2013)〈Quality and equality in British PhD assessment〉：「HESA **does not record** statistics of outcomes」 <http://textjournal.scholasticahq.com/article/28303.pdf>。
+- Houston (2018) Oxford DPhil：多數考生結果為 **minor corrections**；降 MPhil「pretty rare」；考官自估 referral／大修 4–10%～33%、降等「Less than 3%」～「More than 10%」 <https://ora.ox.ac.uk/objects/uuid:07291f0e-e80b-4b06-a6af-b3ac8b90a00e>。
+- Blount（practitioner，非調查，僅供量級參考）：「Something like **80 percent** of submitted theses will get minor corrections; **no corrections, about 10 percent**」 <https://researcher-development.co.uk/wp-content/uploads/2022/07/5.2-JB-corrections.pdf>。
+- Taylor (2022) UKCGE 127 校：**121 校（95%）設「pass subject to minor corrections」**；127 校全部允許 outright pass（**選項存在，非頻率**） <https://ukcge.ac.uk/assets/resources/Developments-in-the-Doctoral-Examination-in-the-UK-Taylor-UKCGE-2022.pdf>。
+- Tinkler & Jackson (2004) *The Doctoral Examination Process*（archive.org 全文片段）：結果類別「Award forthwith with **no or minor corrections**」；「**most had corrections to do** — these varied from a few typographical corrections to more…」。
+- **1983–84 條文本身**已把 minor amendments 寫成常態程序（§22.7，**一個月**）；1997 英國指南同樣說「minor corrections to be completed **usually within a month**（超過一個月就算 referral）」→ 與 §22.7 吻合（2006 才改三個月）。
+- **警語**：搜尋這些百分比時 tesify.app／tesify.uk／thesisroom.com 等 AI 生成頁面大量出現，**不可引用**。
+
+**E. 口試→頒授的時距（本案 vs 近代制度）**
+- 本案：口試 1983-10 中 → UoL AR 函 **1984-02-08**（≈3.7 個月）→ 證書 **1984-03-14**（≈5 個月）；LSE 1984-01-23 函已預告「official letter of award expected in February 1984」。
+- 近代參照：Edinburgh PPLS — College Examinations Committee **每月**開會、口試後 **1 個月內**確認；繳修正本後約 **2 週**邀請繳定稿本；「**You will not officially be awarded your degree until you have gone through the graduation process**」 <https://www.ed.ac.uk/files/atoms/files/viva_timing280417.pdf>；Cambridge Statutes Ch. II §10 的 conferment 綁 General Admission 日；Sussex：未在期限內寄存本則「award will not be ratified and your award letter will not be issued」。
+- 修正期限分布（Taylor 2022）：小修 20% 為 1–2 個月、66% 至 3 個月、9% 超過 3 個月。
+- **未能查得**：任何「viva→award 典型月數」的量化來源。→ **4–5 個月屬正常範圍，不能用來推論有無修改**（有修改：§22.7 一個月，仍在同一區間）。
+- 註：我方先前引「博士學位每月最後一日頒授」出自 **UoL 2006 指引 §34**（本專案自 Wayback 取得並覆核），子代理在公開網頁上未能獨立複核該 2006 文本（來源受限）→ 保留為我方一手覆核。
+
+### 誰在 1983–84 制度裡對「論文」做什麼——四個角色的條文權限表（2026-12-18 補核）
+
+> 起因：用戶質疑「20 餘處手寫塗改，怎麼可能經過 AR 與指導教授？難道指導教授不看論文？」——先把每個角色**在條文上被賦予的動作**列出來。
+
+| 角色 | 條文上對論文的動作 | 有無「校對／查格式／簽名」義務 |
+|---|---|---|
+| **考生** | §11.7 交 3 本、§9.12 typescript or print 並依 AR 指示裝訂、§9.14 摘要（≤300 字，bound with each copy＋loose copy）、§11.8 口試自帶一本（頁碼相同）、§9.7 論文與 entry form 上聲明先前呈交過的作品、§12.1 簽授權 | 全部形式義務都在考生身上 |
+| **指導教授（supervisor）** | **§10.1**：核准論文題目，「The approval is notified to the University **on the examination entry form**」；**§9.8**：考生交合著／與指導教授共同完成之工作時，考生聲明其個人貢獻部分「**certified by the supervisor**」 | **沒有**校對、查格式、檢查裝訂或簽署論文的義務；條文從未要求他在論文上簽名 |
+| **學院（School，本案 LSE）** | §11.1 收 entry form（含 certificate of completion of course of study）並轉大學 | 無格式審查 |
+| **Academic Registrar** | §9.12／§11.7 訂裝訂指示；§13.1 通知結果；§12.1 收授權 | 無審查程序、無退件權條文、無紀錄義務 |
+
+**兩個本子要分開**：**A＝送審三本**（交大學→轉口委，依 1983–84 條文本應成為 §12.1(a) 的寄存本）；**B＝口試自帶那一本**（§11.8，留在考生手上）。**所有「17 處手寫／散裝／無館藏戳章」的觀察都只在 B**（2019 公布本＝LSE 著錄 her personal copy）；A 至今全無。→ 質疑「AR／指導教授怎麼會讓這種本子過關」**打的是 A，而我們手上的影像不是 A**。
+
+**三個時間點**（影像無法判定）：t1 打字後作者自校（打字者 Tina Pei-Wen Sung 之「typing abilities and meticulous **proof-reading**」見致謝頁）；t2 口試前已存在；t3 口試後依 **§22.7** 一個月內修改——該條**未要求重新打字**，只要交口委確認。→ 「手寫」本身不決定哪一時點，也不決定是哪一個本子。密度參考：17 處／365 頁 ≈ 每 21 頁 1 處。
+
+**方法論限制（重要）**：圖書館藏本天生乾淨——作者自校本不進圖書館。因此以 1980 年代 LSE／UCL **館藏**掃描「找不到手寫」，**不能反證**當年個人本普遍有手寫；本專案僅目視 3 篇共 18 頁（`uk-thesis-format-rules.md` 已記），抽樣也不足。→ 「同年代沒人這樣」這條路在證據上走不通。
+
+> **更正註記（2026-12-18，同日）**：上一段對「1983–84 年」這一時期**套用過度**。1983–84 制**沒有**「口試後考生另交兩本定稿本」的程序（§11.7 三本口試前交、§12.1(a) 授學位後寄存；「口試後另交定稿」是 2006／2007 才有的），故**當年入藏圖書館的那一本，來源就是送審本那一批**。因此本專案已下載比對的 **LSE 1980–84 共 27 篇博論「無一篇有作者手寫更正」**（`蔡英文論文爭議.md:246`、`thesis-controversy-digest.md:385`；手寫只見館方索書號與館章）**可以**用作「該時期送審／典藏文本是乾淨打字本」的實證，只是抽樣細看僅 3 篇共 18 頁、且無自動手寫偵測。→ 更精確的表述：**「作者自校本不進館」對 2006 年以後成立；對 1983–84 這一時期不成立——館藏本即送審本，館藏本乾淨＝送審本乾淨的推定。**
+
+### 「口試前校方有沒有人檢查格式？」——1983–84 規章：**沒有檢查程序**（2026-12-18 補核）
+
+> 起因：用戶問「論文不准手寫，口試當天之前校方會不會有人檢查合不合規定、有沒有裝訂好、是不是單頁印刷、空一行有沒有落實？」
+
+**(1) 全書關鍵詞檢索（20 頁全部 OCR，180 dpi，RapidOCR）**：`one side`／`margin`／`spacing`／`double`／`quarto`／`A4`／`hard-bound`／`soft-bound`／`stitch`／`sew` —— **1983–84 規章一字未見**。規章層級的形式條文只有四條：**§9.12**（typescript or print ＋ 依 AR 指示裝訂）、**§9.14**（≤300 字摘要，bound with each copy ＋ 另交 loose copy）、**§11.7**（3 本；2 本依 AR 指示裝訂；第 3 本 at least adequately bound）、**§11.8**（口試自帶一本、頁碼相同）。另有 **§9.7**：先前已呈交過的著作「shall indicate **on his entry form and also on his thesis**」（規章預期論文上有考生自己的聲明）。
+
+→ **「單頁印刷」「空一行（行距）」不是 1983–84 條文要求**；若要說有，只能來自 AR 的裝訂／呈交指示（未取得）或 **BS 4821**（建議標準；1972 版要求 A4、「bound permanently between boards stiff enough to stand up on a shelf」、字元不小於 8pt；BSI 主張著作權，故大學手冊不逐字轉載，見 `uk-thesis-format-rules.md`）。→ **這兩項不能用來指不符規定。**
+→ **「不准手寫」的準確講法**：§9.12 是正面要求「presented in **typescript or print**」；規章**沒有**「禁止手寫」字樣，且 §22.7 的口試後小修改路徑未要求重新打字（只要交口委確認）。
+
+**(2) §11 全節逐字（p.1510–1511）——沒有任何「格式檢查／退件／簽核」機制**：
+- §11.1 entry form 由 **School or Institute** 收件（含 certificate of completion of course of study）；
+- **§11.3**：entry form 不得早於課程完成前 6 個月、**至遲於提交論文前 4 個月**（舊制重考者可同時交）；
+- **§11.4**：entry form 須附「a short description of the content of the thesis in about 300 words **to assist in the appointment of suitable examiners**」→ 大學**依 300 字說明指派口委**（指派所依據的是說明，不是論文本身）；
+- §11.5 最早提交日（課程完成後次月 1 日）；**§11.6**：entry form 後 **18 個月**未提交論文即取消報考；
+- §11.7／11.8 見上；§11.9–11.11 為 M.Phil. 筆試日期表。
+- **全文沒有**：格式審查人員、檢查表單、不合格退件條款、簽核戳記義務、罰則。→ 條文層面的「格式關卡」是**考生義務**（§9.12／9.14／11.7）＋**口委判斷**（§22）＋**寄存為授學位的行政後果**（§12.1(a)）。
+
+**(3) 對照後期與他校——英式體制的檢查點在口試之後，不在之前**：
+- UoL 2006／2007 指示明寫責任在考生：「You must make every effort to correct errors before submission. **It is not the task of Examiners to act as editors and/or proof-readers of a thesis.**」
+- UoL 2006 §34／2007：**收到兩本修正後定稿才發布結果／於月底授學位**；York Ordinance 2.8：口委報告須待「corrections 完成至至少 internal examiner 滿意」＋**兩本已裝訂寄存**才經 Board 核定。
+- 1983–84 制更沒有「口試後另交兩本」——**典藏本只能取自口試前交的那三本**（有修改時是 §22.7 一個月內交回口委確認的本子）。→ **這正是 AR 要在 §9.12／§11.7 管裝訂的原因**（那幾本預定成為 §12.1(a) 的寄存本）。
+
+**(4) 對本案的三個推論（標記推論）**：
+1. **「校方怎麼會收散裝＋手寫的本子」這個質疑不成立**：2019 公布本（散裝、無館藏戳章、LSE 著錄 her personal copy）最合理的定位是 **§11.8 口試自帶的那一本**，本就不經收件櫃檯；更一審的散裝認定也是就**這一本**勘驗，不是就送審本勘驗。
+2. **反過來可用的是**：若它真是送審本，則形式上違 §11.7（3 本中任一本都須「依 AR 指示裝訂」或「at least adequately bound」）與 §9.12（typescript or print）——**前提仍未證**（無館章、personal copy、2019 係由影本再影印）。
+3. **不能用「沒人檢查」或「一定有人檢查」當證據**：條文既未設檢查程序，也未設紀錄義務；「櫃檯看一眼就覺得不對」只能是很弱的常識推論（裝訂是最一眼可見的項目），無文件可證。
+
+**旁證細節**：BRITS（1989）著錄 `403 p.`；2019 公布本為 **417 個 PDF 頁**（印刷頁 i–xviii ＋ 1–365 ＋ 參考文獻，PDF p407＝印刷頁 365），差額落在 2019 年新增的前置物與前置頁數上——**頁數紀錄的來源（大學端或 entry form）未知**，可查但僅屬旁證。
+
+### §21–§22 全讀（p.1528–1530）：**沒有**「大學／AR 把論文寄給口委」的條文（2026-12-18 補核）
+
+> 起因：用戶問「1983 年蔡的論文，是經過 AR 寄給口委嗎？」本輪把 §21、§22 全文逐頁 OCR（PDF p18–19；`gs -r220` 分帶 OCR，RapidOCR）重讀一次，確認「送審本如何到達口委手上」在 1983–84 規章中**完全未規定**。
+
+- **§21**（p.1528）標題「Method of Examination for the Ph.D. degree」；§22（p.1529）「Conduct of Ph.D. Examination」。
+- **§22.2**（p.1529，OCR 有殘缺，僅列可讀片段）：「…examine the candidate orally and at their discretion by written papers or practical examination or by both methods on the subject of the thesis and, if they see fit, on subjects relevant thereto.」→ 只規定考試方式，**未提論文由誰交付口委**。
+- **§22.3**：考生口試須自帶一本（「an additional copy of their thesis, as stated in paragraph 11.7 above」）。
+- **§22.4–22.6**：thesis adequate 但口試／筆試未過 → 得准 **18 個月內**重新呈交（re-presentation）；thesis 不足但足資修改 → 亦 **18 個月**內呈修正本，原則上須再口試，得裁量豁免。
+- **§22.7**：小修改 **一個月**，修正本「submitted to the examiners or to one of their number nominated by them for confirmation」。
+- **§22.8**（p.1529–1530）：PhD 未達標而達 M.Phil. 標準的處理（含 (a)–(e)）。
+- **§22.9**：未通過者不得再考，得申請 de novo 註冊、**換題目**重新註冊。
+- **§22.10**：「Subsequent consideration of a candidate's representations regarding the assessment of his submission may be arranged under procedures approved by the Senate.」→ 1983–84 已有**申訴（representations）**條文，由 Senate 核可之程序辦理。
+- 頁腳：p.1530「**University of London 1983 / RB37813 (6650) 8.83**」（1983 年 8 月印製）。
+
+**結論（條文層）**：1983–84 制對「送審本 → 口委」這一腿**沉默**。條文只規定考生把 **3 本交「the University」**（§11.7，其中 2 本依 Academic Registrar 指示裝訂）、口試另自帶 1 本（§11.8／§22.3）。→ 「**由 AR／大學端寄交口委**」是**唯一與條文相容的推論**（三本在口試前已在大學手上，口委手上那兩本必是大學所收的那兩本），但屬**行政慣例推論**，非條文。直接文本證據要等到 **2006 指引 §26**（RDEO「sends … with the thesis to one of the examiners」），那是 23 年後的旁證；1984 年負責此事的中央單位由兩件事定位：結果通知依 §13.1 由 **Academic Registrar** 為之，她的通過函署名即 AR（G F Roberts，ref **AR/HDE/PhD**）；「Research Degree Examinations Office（RDEO）」是後期名稱，不宜直接套回 1984。
+
+**對本件的意義**：若送審本是 AR 端那兩本，則她 1983-10 口試自帶的那一本是**第 4 本**——與 LSE Research Online 著錄為「her personal copy」、題名頁無館藏戳章、帶手寫修改相符；亦即**有手寫痕跡的那一本不必然是口委讀過的那一本**（同一性仍需靠 §22.7 確認程序／yellow sheet 類文件）。**仍缺**：AR 的裝訂與呈交指示（§9.12／§11.7「instructions obtainable from the Academic Registrar」，可能同載送審流程）、LSE Graduate School 1980 年代行政指示、UoL Calendar 1983–84 的 examinations 章。
 
 ### 「三本全遺失」的機率評估（依 1983–84 條文＋現有零散事實）
 
@@ -99,7 +221,7 @@ authoring_mode: ai_generated
 
 **校正稿未提、但同屬 1983–84 條文而重要的四點**：
 1. **§12.1(a) 的寄存條件是「if a degree is awarded」**（以授學位為條件，不是以口試完成為條件）。
-2. **§9.14**：每本論文須附 ≤300 字摘要，並**另交一份 loose copy**；**§12.1(b)** 授權大學把摘要供 **Aslib index of theses** 刊登。
+2. **§9.14**：每本論文須附 ≤300 字摘要，並**另交一份 loose copy**；**§12.1(b)** 授權大學把摘要供任何出版清單／中央摘要檔（原文未點名 Aslib）。
 3. **§12.1(c)**：授權大學借給 **British Library**，由 BL 製作 **microform** 供館際互借與供應；**§12.1(e)**：大學「得製作 **microform 作為 archival copy 永久取代原件**」。→ 紙本數目（2 館）之外，還有微縮層次。
 4. **§13**：口委決定後由 **Academic Registrar** 通知結果，文憑於授學位後送達；**1983–84 條文未見「口委寄回論文」或「口試後考生另交定稿」之規定**。
 
