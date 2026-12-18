@@ -12,6 +12,7 @@
 - `蔡英文論文爭議.md` —— 蔡英文博士論文爭議的雙方主張與查證彙整（彙整稿，細節以 `cairn/` 為準）。
 - `bs4821_thesis_regulation_research.md`、`uk_thesis_errata_evidence.md` —— 英國國家標準 BS 4821 與 1980 年代論文修改／勘誤規定的查證。
 - `cairn/` —— 知識層：`ROADMAP.md` 路線圖、各知識專題文檔（證據分級、手寫記號逐項核對、判決引文、英國規章原文等）。
+- `alterations/` —— **手寫塗改處的放大影像**：2019 年 LSE 公布本上被指為「20 餘處手寫塗改」的頁面逐處裁切（300 dpi、未修圖、每張一行上下文），含索引表與合併 PDF `handwritten-marks-all.pdf`。見 [`alterations/README.md`](alterations/README.md)。
 - `folios.json`、`folios_ncl.json`、`lse_index.json` —— 衍生素引：兩份論文的頁首頁碼 OCR 結果、LSE Research Online 1980–1984 論文清單擷取（書目來源見 `SOURCES.md`）。
 - `folios.py`、`folio_ncl.py`、`ocr_safe.sh`、`tools/archive_fts.py` —— 頁首頁碼 OCR 與 archive.org 全文查詢的小工具。
 
